@@ -17,6 +17,9 @@ I am a cybersecurity student and aspiring SOC Analyst with an interest in threat
 </div>
 
 ## Projects and Labs
+### [LimaCharlie EDR Home Lab](https://github.com/Joe-Dixon136/limacharlie-edr-home-lab/blob/main/README.md)
+*EDR lab utilizing LimaCharlie and Atomic Red Team to simulate Windows persistence techniques (T1053.005, T1547.001, T1136.001) and created automated YAML D&R rules*
+
 ### [AWS Security Monitoring & Incident Detection](https://github.com/Joe-Dixon136/aws-cloud-detection-lab/blob/main/README.md)
 *Simulated active network attacks (including Nmap scanning and SSH brute-force attempts) to evaluate AWS GuardDuty detection capabilities and configure automated CloudWatch alerting*
 
