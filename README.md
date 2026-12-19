@@ -1,7 +1,7 @@
 # Hey! I'm Joe👋
 <a href="[https://linkedin.com](https://www.linkedin.com/in/joseph-dixon-923ab2245/)"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a UNCC graduate and aspiring Cybersecurity Analyst with an interest in threat detection, information security and cloud computing
+I am a UNCC graduate and aspiring Cybersecurity Engineer with an interest in threat detection, information security and cloud computing
 
 ## Certifications
 <div>
